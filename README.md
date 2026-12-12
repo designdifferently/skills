@@ -1,107 +1,62 @@
-# Design Differently (free version)
+# Design Differently Skills
 
-A quick cure for vibecoded apps and sites. One prompt scans your frontend, removes AI artifacts, fixes UX and leaves rules in your repo so the next prompts keep it clean. Your logo and brand stay. Works in Claude Code, Codex, Cursor, Lovable, v0, Bolt, Replit and more.
+A quick cure for vibecoded apps and sites. The library starts with **Anti-vibecoding**, a frontend audit that flags generic design defaults, fixes the issues you choose, and helps future changes stay consistent with your brand.
+
+## Install
+
+Run this from your project directory and select the agent you use.
+
+```bash
+npx skills@latest add designdifferently/skills
+```
+
+To install just Anti-vibecoding, use this command.
+
+```bash
+npx skills@latest add designdifferently/skills --skill anti-vibecoding
+```
+
+For installation across projects, add `--global`. To see available skills without installing, add `--list`.
+
+| Skill | When to use it |
+| --- | --- |
+| [Anti-vibecoding](skills/anti-vibecoding/SKILL.md) | Your frontend feels generic, shows scaffold defaults, or has inconsistent interactions. |
 
 ## What it does
 
-The agent reads your code and lists what gives it away as AI-built: overused fonts, emoji, em dashes and AI phrasing, glass headers, fade-in animations, blinking live dots, icons in tinted boxes, accent-bar callouts, browser-default controls and scrollbars, tooltips that hang in the air, dialogs that jump in size, a missing favicon.
+Open your coding agent and ask it to use **Anti-vibecoding**. The [example prompt](PROMPT.md) starts with a review and a numbered list. Reply `all` or pick the fixes you want. If you already know which screens or fixes you want, include them in your request.
 
-You reply `all` or pick the numbers you want. The agent applies only those, checks the result, and posts a report with before and after screenshots.
+The agent inspects examples such as generic font and icon choices, repetitive effects, templated copy, jumpy dialogs, and hard-to-reach controls. It applies the selected fixes and reports how it checked them, with before-and-after screenshots when available.
 
 ## What you will notice
 
-Most of the change shows up when you use the product. Dialogs keep their size. Save and Close stay in reach. Tooltips appear on hover and go away when they should. Focus rings show up for the keyboard only. Images don't get dragged by accident. Copy reads like a person wrote it.
-
-The site looks more professional, and still looks like yours.
+Most of the change shows up when you use the product. Dialog actions stay in reach. Tooltips appear when useful and go away when they should. Keyboard focus stays visible. Copy reads like a person wrote it.
 
 ## Your brand stays
 
-The skill works from what you already built. It keeps your logo, the font set in your logo, and the color your logo and main button use. It replaces what an AI tool picked by default, and leaves what you chose on purpose.
-
-If your logo turns out to be generated in code, the skill does not redraw it. It tells you in the report, so you can decide what to do with it.
+The skill works from what you already built. It uses your logo, fonts, colors, and existing design system as evidence. If the branding itself needs a decision, the report flags it for you.
 
 ## What happens to your repo
 
-Commit your work before you run the skill, so you can review every change as one diff.
+| Area | Expected change |
+| --- | --- |
+| Presentation | Scoped updates to styles, tokens, shared components, or page metadata. |
+| Copy | Light edits that preserve meaning and tone. |
+| Interaction | Improvements to behavior such as focus, overlays, touch targets, or feedback. |
+| Design rules | Approved project-specific decisions recorded in the existing guidelines or `DESIGN_RULES.md` when useful. |
 
-| | What |
-|---|---|
-| Changed | Styles, design tokens, shared components (buttons, dialogs, tooltips, dropdowns, badges), visible copy, page titles |
-| Added | Font files in your repo (for example `public/fonts/`), a favicon if you had none, `DESIGN_RULES.md` |
-| Added one line to | `CLAUDE.md`, `AGENTS.md`, Cursor rules, Windsurf rules, Copilot instructions, `replit.md`, whichever exist. If none exist, it creates `CLAUDE.md` and `AGENTS.md` |
-| Removed | Google Fonts and other external font links, unused font packages, decorative fade-in and blur-in code, emoji in the UI |
-| Temporary | `.design-differently/` with the screenshots. Do not commit it; delete it when you have looked at them |
-| Not touched | Business logic, data, routing, backend, environment variables |
-
-## The rules stay in your repo
-
-Vibecoding tends to undo design work. The next prompt brings back the fade-in, the em dash, the second button component.
-
-So at the end the skill writes `DESIGN_RULES.md` with the rules it applied to your project: your fonts and where they live, your color tokens, your shared components, and everything that is now banned. It links that file from your agent instruction files. Every agent that edits the project later reads those rules before it writes UI code, and your next prompts build on the fixes instead of breaking them.
-
-You can edit `DESIGN_RULES.md` by hand. If you run the skill again, it updates the file and keeps your edits.
-
-## Updates
-
-The skill is updated as new vibecoding patterns show up. The latest version is always in this repo.
-
-To update, replace your copy of `SKILL.md` with the one from this repo, in the same folder. Do not keep the old and new versions side by side, because agents would see two skills with the same name. Watch the repo or check Releases to see what changed.
-
-## What is inside
-
-| File | What it is |
-|------|------------|
-| `SKILL.md` | The skill: rules, detection patterns and workflow for the agent |
-| `PROMPT.md` | The prompt you paste into the chat to run it |
-| `README.md` | This file |
+If you run the skill again, it reads your existing design rules and keeps the decisions you added by hand.
 
 ## Built for
 
-The skill is plain Markdown, so any agent that reads files or accepts instructions can use it. It was written and tuned for these.
+Claude Code, Codex, Cursor, and other coding agents supported by the `skills` installer. An agent with repository and browser access can run the full workflow. For an agent or hosted builder without the installer, give it the [complete skill folder](skills/anti-vibecoding) so it can also read the supporting references.
 
-**Coding agents with access to your files and terminal.** The skill runs its full workflow here, including searches, checks and screenshots.
+## Updates
 
-| Tool | Where to put `SKILL.md` |
-|------|-------------------------|
-| Claude Code | `.claude/skills/design-differently/SKILL.md` in the project, or `~/.claude/skills/design-differently/SKILL.md` for every project |
-| Claude (app) | Settings, Capabilities, Skills: upload the `design-differently` folder as a zip |
-| Codex | `.codex/skills/design-differently/SKILL.md`, or reference it from `AGENTS.md` |
-| Cursor | `.cursor/rules/design-differently.mdc` (paste the content), or keep `SKILL.md` in the repo and mention it in the prompt |
-| Windsurf, Cline, Zed, Copilot agent | Keep `SKILL.md` in the repo and mention its path in the prompt |
+Run `npx skills@latest update anti-vibecoding` to update a managed installation, or run the install command again. If you installed the former `design-differently` skill, switch your calls to `anti-vibecoding` and remove the old local copy when you no longer need it.
 
-**Hosted app builders.** The skill works from the files the builder can read and skips the terminal steps.
+## License and resources
 
-| Tool | Where to put `SKILL.md` |
-|------|-------------------------|
-| Lovable | Project knowledge, or attach the file in chat |
-| v0 | Project instructions, or attach the file in chat |
-| Bolt | Project prompt, or attach the file in chat |
-| Replit Agent | Upload to the project and mention its path in the prompt |
+The public skill files and documentation are available under the [MIT License](LICENSE).
 
-Then paste the content of `PROMPT.md` into the chat.
-
-## Best results with
-
-Use the strongest coding model your tool offers. The skill asks the agent to read a whole codebase, hold many rules at once and check its own work, which smaller models tend to cut short.
-
-If your tool lets you set reasoning effort or thinking level, set it to high or extra high for this run. You apply the skill once per project and the rules then stay in the repo, so it is worth spending more tokens one time for a better result.
-
-| Works best | Works, with less thorough checks | Not recommended |
-|------------|----------------------------------|-----------------|
-| Claude Opus and Sonnet, latest versions | Claude Haiku | Small local models |
-| GPT-5 class models, Codex models | Fast or mini variants of the models on the left | Models without tool use |
-| Gemini Pro, latest version | Gemini Flash | |
-
-## What it does not do
-
-- It does not touch business logic, data, routing or backend.
-- It does not install libraries. Font files are the one exception, and they go into your repo.
-- It does not create a new brand, logo or design system. It works with the one you have.
-
-If you correct one of the agent's fixes during the run, it adds a short note to the Gotchas section of its own `SKILL.md`, so the next run avoids the same mistake.
-
-## Want the full version
-
-The full Design Differently skill adds visual hierarchy, copywriting, color harmony, typography, icons and SVG, motion and speed, with library setup and UI tests. It comes with a step-by-step course.
-
-https://designdifferently.co/
+[More free resources from Design Differently](https://designdifferently.co/freebies)
