@@ -24,7 +24,7 @@ For installation across projects, add `--global`. To see available skills withou
 
 ## What it does
 
-Open your coding agent and ask it to use **Anti-vibecoding**. The [example prompt](PROMPT.md) starts with a review and a numbered list. Reply `all` or pick the fixes you want. If you already know which screens or fixes you want, include them in your request.
+Open your coding agent and ask it to use **Anti-vibecoding**. For a review, it returns a numbered list of findings. Reply `all` or pick the fixes you want. If you already know which screens or fixes you want, include them in your request.
 
 The agent inspects examples such as generic font and icon choices, repetitive effects, templated copy, jumpy dialogs, and hard-to-reach controls. It applies the selected fixes and reports how it checked them, with before-and-after screenshots when available.
 
