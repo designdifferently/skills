@@ -1,0 +1,4 @@
+interface:
+  display_name: "Native UI"
+  short_description: "Fix touch, focus, keyboard and scroll behavior"
+  default_prompt: "Use $native-ui to fix the mobile keyboard and keyboard navigation in this form."

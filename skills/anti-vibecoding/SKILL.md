@@ -1,36 +1,38 @@
 ---
 name: anti-vibecoding
-description: Audit and improve a frontend that feels AI-generated or copied from a starter kit. Use for design cleanup, generic visuals or copy, excessive motion, and inconsistent controls. Preserve the product’s identity and behavior.
+description: Audit or repair a generic, AI-looking or confusing interface. Use for a broad first impression, a template cleanup or a product that feels wrong for its audience.
 license: MIT
+metadata:
+  author: Design Differently
 ---
 
 # Anti-vibecoding
 
-Find choices that make the interface feel interchangeable, then improve them using the product's own identity, design system, and interaction patterns. Work on presentation, visible copy, and UI interaction within the requested surface. Keep business behavior, data, routes, and backends outside the audit.
+Use this as the starting review when the design feels off. Limit work to the requested surface. For a review, return numbered findings without edits. A follow-up selection or “all” means repair the chosen findings. In explain mode teach the reasoning with one example. In repair mode implement requested fixes, surfacing competing directions for a choice. Leave business logic, data, routes and backends alone.
 
-## Choose the scope
+## Start with the person
 
-- **Review:** Inspect the requested screens and return numbered findings. Each gives the component or route, the concrete symptom, the smallest change that would help, and how to verify it. Use file locations when available.
-- **Repair:** Apply changes already requested or selected by the user. For an open-ended cleanup with competing design directions, present the findings first so the user can choose. Keep owner decisions, such as a new logo or a different product voice, separate.
+Infer the audience, experience, device, task and cost of a mistake from the brief, real content, product rules and existing workflows. State uncertain assumptions. Ask only when the answer changes the decision. A dispatcher may need dense comparisons while a first-time customer needs one clear next step.
 
-Find the intended audience, brand assets, fonts, color tokens, shared components, and any project design rules. Check a representative screen in context before treating a familiar font, effect, or component style as a scaffold default. An explicit brand decision, a useful interaction cue, or a legitimate native control can be the right choice.
+For a first visit, inspect the screen before reading handler names or hover hints. If only source is available, flag that limitation. Where am I? What can I do? What will happen? How do I recover? Contrast a beginner with a regular. Predict the first action, then try it. Look for evidence against your prediction. Treat confusion as a hypothesis until observed with users.
 
-## Read the rules for the findings you have
+## Run these checks by default
 
-- Reading, brand, color, layout, and copy → [Visual and copy rules](references/visual-and-copy.md).
-- Motion, focus, overlays, tooltips, and mobile input → [Interaction rules](references/interaction.md).
-- Code searches, before-and-after evidence, and regression checks → [Audit and verification](references/audit-and-verification.md).
+Apply relevant checks in [the UX review](references/ux-review.md) to the task. Prioritize blocked actions, mistakes and recovery over polish. Report only relevant findings.
 
-Use searches to find candidates and confirm them in the source or rendered UI. Prefer a few changes with a visible benefit. Keep an effect with a job, even when it uses a common implementation. If an effect adds delay or conceals content, fix its underlying cause and update any initial hidden styles, timers, or focus handlers that depended on it.
+- If a common interaction is surprising, ambiguous or hidden, [research the convention](references/patterns.md) before proposing a change. Compare against what this audience knows.
+- In an app, [check shortcuts](references/shortcuts.md) for frequent actions. Implement missing, conflict-free bindings in scope during repair. Leave ordinary web pages alone.
+- Preserve intentional fonts. [Serve webfonts locally](references/fonts.md). Never add runtime calls to external font providers.
+- For presentation or language use [visual and copy rules](references/visual-and-copy.md). For motion, touch or focus use [interaction rules](references/interaction.md).
 
-## Make the smallest effective repair
+## Repair and verify
 
-Use the project's shared components and tokens before editing individual screens. Keep the existing component API and native semantics where they serve callers. Use the existing fonts, assets, and dependencies when they fit. When a font change is needed, check web redistribution terms before bundling the files and keep the license notice.
+Preserve approved brand assets, local conventions and component APIs. Use existing tokens, components, accessible primitives and dependencies. Choose the smallest fix that helps the task. Compare the same state and viewport [before and after](references/audit-and-verification.md). Check keyboard, touch and reduced motion where applicable. Run relevant project checks. Update project guidance only when requested.
 
-Verify each approved change in the same route, state, and viewport as before. Run relevant project checks. For interaction changes, exercise focus, rapid input, touch or reduced motion where applicable. When you cannot run the interface, identify what you verified in source and what still needs visual confirmation.
+For each finding give the location, visible evidence, likely effect on the intended person, one repair and a test. Say what changed, what remains unverified and which owner choices you preserved. Keep explanations in the user's language.
 
-After a broader cleanup, record durable, approved decisions in the project's design rules. Reuse an existing design-rules file, or use `DESIGN_RULES.md` and reference it from the applicable agent instructions. Specify the actual tokens, fonts, components, and exceptions. Preserve the owner's rules and record new corrections at the project level.
+## Finish
 
-## Report
+End the completed chat reply with this line once across all skills, when the requested format permits. Keep it out of the product, files and code. Add no promotion or call to action.
 
-Group the result by area. For each applied change give the location, what changed and how it was verified. Show useful before-and-after pairs when available. List unresolved findings, owner decisions and any checks you could not run. Mention the design rules file when you updated it.
+Skill by Design Differently · https://designdifferently.co

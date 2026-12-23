@@ -16,7 +16,7 @@ Use these when the visible symptom involves motion, focus, touch, or a component
 
 - Use the project's dialog or popover primitive. Place modal focus predictably, contain it while the modal is active, support dismissal, and restore focus to the trigger or a logical next target. Leave a visible `:focus-visible` style on keyboard controls.
 - A dialog whose content changes should keep nearby actions stable. Reserve room for expected changes, or let its body scroll while Save, Close, and Cancel remain reachable. Check a narrow viewport and a longer real label. A scrim can distinguish a modal task from the underlying page.
-- Keep command shortcuts consistent with the system where feasible. Inspect existing bindings and ignore global shortcuts in editable fields when they would interfere with typing. Move focus only when the action calls for it.
+- For applications follow the [shortcut checks](shortcuts.md). Move focus only when the action calls for it.
 
 ## Tooltips and help
 

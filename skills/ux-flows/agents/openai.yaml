@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX flows"
+  short_description: "Clarify tasks, empty states and error recovery"
+  default_prompt: "Use $ux-flows to walk through project creation and fix the empty and failed states."

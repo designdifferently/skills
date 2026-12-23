@@ -1,0 +1,11 @@
+# Build and diagnose
+
+Describe the transition by trigger, initial and final values, timing, easing, origin, interruption and reduced-motion behavior. Locate the component that owns the state. For a handoff include the reproduction, intended change, dependencies, verification and an observable acceptance criterion.
+
+- Use CSS for simple states, browser view transitions for meaningful continuity when supported, the Web Animations API for controllable playback, and an existing physics library for coupled springs. Keep state changes functional when the API is absent or navigation is interrupted.
+- Move pixels with transforms and opacity when geometry should stay fixed. Avoid animating top or left each frame. Animate dimensions deliberately when reflow is the point. Name properties explicitly. Avoid transition: all. Suppress stray transitions during theme changes and restore after the new paint.
+- Prefer compositor-friendly motion but measure it. Record dropped frames with a browser performance trace under realistic CPU load. A frame allows about 16.7 ms at 60 Hz and 8.3 ms at 120 Hz including browser work. Check long tasks, layout reads after writes, paint area, expensive filters and oversized layers. Batch reads and writes. Keep continuous values outside React renders, using a motion value, ref or a single animation frame loop. Clean up work on exit.
+- If a transform stutters, isolate competing transforms, rounding and rasterization. Add a temporary layer hint only after measuring a benefit. Remove it afterward.
+- Test the midpoint with rapid open-close-open and a route change. Cancel old timers and callbacks. Continue from the visible value. Guard against stale completion hiding new content. State, cleanup and focus must also work when duration is zero or an end event never fires.
+- With prefers-reduced-motion, remove travel, shakes, parallax, looping and large scaling. Prefer an instant update or a brief non-spatial cue. Preserve direct control and explicit status. Check live preference changes in long sessions.
+- To remove an effect trace its initial hidden CSS, observers, timers, wrappers, event handlers and unmount logic first. Remove only dependencies unique to that effect. Reload with motion disabled to catch invisible content or blocked input. Compare a recording or trace before and after.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Layout"
+  short_description: "Keep hierarchy and spacing clear under real data"
+  default_prompt: "Use $layout to stress-test this table at phone and desktop widths and fix the jumps."

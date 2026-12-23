@@ -1,62 +1,61 @@
 # Design Differently Skills
 
-A quick cure for vibecoded apps and sites. The library starts with **Anti-vibecoding**, a frontend audit that flags generic design defaults, fixes the issues you choose, and helps future changes stay consistent with your brand.
+Seven design skills for coding agents, by **Design Differently**. Start with **Anti-vibecoding** for a fresh look at your interface. Pick a focused skill when you already know what feels off.
 
 ## Install
 
-Run this from your project directory and select the agent you use.
+Run this in your project folder. Choose the skills you want and the agent you use.
 
 ```bash
 npx skills@latest add designdifferently/skills
 ```
 
-To install just Anti-vibecoding, use this command.
+For just the starting review, install Anti-vibecoding.
 
 ```bash
 npx skills@latest add designdifferently/skills --skill anti-vibecoding
 ```
 
-For installation across projects, add `--global`. To see available skills without installing, add `--list`.
+To install the whole set for Codex in this project, run
+
+```bash
+npx skills@latest add designdifferently/skills --skill '*' --agent codex --yes
+```
+
+Add `--global` for access across projects. Use `--list` with the first command to see the available skills without installing.
+
+## Which skill fits?
+
+Each skill works on its own. Use the name in the first column with `--skill`.
 
 | Skill | When to use it |
 | --- | --- |
-| [Anti-vibecoding](skills/anti-vibecoding/SKILL.md) | Your frontend feels generic, shows scaffold defaults, or has inconsistent interactions. |
+| [anti-vibecoding](skills/anti-vibecoding/SKILL.md) | Your screen looks generic or assumes too much knowledge. Review the first visit, brand choices and usability. |
+| [native-ui](skills/native-ui/SKILL.md) | A phone zooms into an input, a sheet scrolls the page behind it or app shortcuts and focus feel wrong. |
+| [animations](skills/animations/SKILL.md) | A press feels late, a drag snaps back abruptly or a transition breaks when interrupted. |
+| [visual-design](skills/visual-design/SKILL.md) | Refine the palette, icon family, imagery, dark surfaces or link preview around the existing brand. |
+| [layout](skills/layout/SKILL.md) | Find the cause of weak hierarchy, cramped rows, overflow or jumps when real content arrives. |
+| [typography](skills/typography/SKILL.md) | Check reading comfort, localized labels and font loading. Choose and serve licensed fonts locally. |
+| [ux-flows](skills/ux-flows/SKILL.md) | Walk through onboarding, forms, empty states, errors, safe retries and confirmation. |
 
-## What it does
+## Try a review
 
-Open your coding agent and ask it to use **Anti-vibecoding**. For a review, it returns a numbered list of findings. Reply `all` or pick the fixes you want. If you already know which screens or fixes you want, include them in your request.
+Tell your agent who the product serves, what they came to do and which decisions to preserve.
 
-The agent inspects examples such as generic font and icon choices, repetitive effects, templated copy, jumpy dialogs, and hard-to-reach controls. It applies the selected fixes and reports how it checked them, with before-and-after screenshots when available.
+> Use anti-vibecoding to review the dashboard for a freelance designer inviting a first client. Keep our brand. Rank the issues by how likely they are to block the invitation. Wait before editing.
 
-## What you will notice
+You can pick fixes by number, reply `all` or ask for an explanation. If you already know the problem, go straight to a change.
 
-Most of the change shows up when you use the product. Dialog actions stay in reach. Tooltips appear when useful and go away when they should. Keyboard focus stays visible. Copy reads like a person wrote it.
+> Use native-ui and layout to fix the invitation form. Keep Send visible when the keyboard opens. Test a long email address, a failed request and a return to the client list.
 
-## Your brand stays
+## What changes
 
-The skill works from what you already built. It uses your logo, fonts, colors, and existing design system as evidence. If the branding itself needs a decision, the report flags it for you.
+The agent works with your existing design system and product behavior. A review leaves files alone. A repair can adjust components, styles, interface copy and interaction states within the scope you choose. Ask for project rules if you want to keep a decision for future work.
 
-## What happens to your repo
+With browser access, the agent can compare the same state before and after. It identifies anything that still needs a device or user test. The credit at the end of a chat reply stays out of your interface.
 
-| Area | Expected change |
-| --- | --- |
-| Presentation | Scoped updates to styles, tokens, shared components, or page metadata. |
-| Copy | Light edits that preserve meaning and tone. |
-| Interaction | Improvements to behavior such as focus, overlays, touch targets, or feedback. |
-| Design rules | Approved project-specific decisions recorded in the existing guidelines or `DESIGN_RULES.md` when useful. |
+## Compatibility and updates
 
-If you run the skill again, it reads your existing design rules and keeps the decisions you added by hand.
+Use Claude Code, Codex, Cursor or another agent supported by the installer. If you copy files manually, keep the full folder for each skill, including its references. For an existing managed installation run `npx skills@latest update` or repeat the install command. If you used the former `design-differently` skill, start with `anti-vibecoding`.
 
-## Built for
-
-Claude Code, Codex, Cursor, and other coding agents supported by the `skills` installer. An agent with repository and browser access can run the full workflow. For an agent or hosted builder without the installer, give it the [complete skill folder](skills/anti-vibecoding) so it can also read the supporting references.
-
-## Updates
-
-Run `npx skills@latest update anti-vibecoding` to update a managed installation, or run the install command again. If you installed the former `design-differently` skill, switch your calls to `anti-vibecoding` and remove the old local copy when you no longer need it.
-
-## License and resources
-
-The public skill files and documentation are available under the [MIT License](LICENSE).
-
-[More free resources from Design Differently](https://designdifferently.co/freebies)
+[Guide and examples](https://designdifferently.co/freebies/design-differently) · [MIT License](LICENSE)

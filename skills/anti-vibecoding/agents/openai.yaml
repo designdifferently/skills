@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anti-vibecoding"
+  short_description: "Spot generic design and confusing first steps"
+  default_prompt: "Use $anti-vibecoding to review the first screen for my target audience and rank fixes before editing."
