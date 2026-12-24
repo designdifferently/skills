@@ -1,0 +1,17 @@
+{
+  "name": "designdifferently",
+  "owner": {
+    "name": "Design Differently",
+    "url": "https://designdifferently.co"
+  },
+  "description": "Design Differently tools for reviewing and improving interfaces.",
+  "plugins": [
+    {
+      "name": "dd",
+      "displayName": "Design Differently Skills",
+      "source": "./",
+      "description": "Seven skills for auditing and refining web and app interfaces. Start with /dd:anti-vibecoding for a first review.",
+      "category": "design"
+    }
+  ]
+}

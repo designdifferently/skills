@@ -24,6 +24,29 @@ npx skills@latest add designdifferently/skills --skill '*' --agent codex --yes
 
 Add `--global` for access across projects. Use `--list` with the first command to see the available skills without installing.
 
+### Claude Code
+
+Choose one installation method. For all seven skills as a plugin, run this inside Claude Code 2.1.275 or later.
+
+```text
+/plugin install dd --marketplace designdifferently/skills
+```
+
+Run `/reload-plugins` to refresh the current session. Type `/dd:` to see the available commands. For example, try
+
+```text
+/dd:anti-vibecoding Review the first screen for a new customer. Rank the issues before editing.
+/dd:native-ui Check keyboard focus and a drag released outside the panel.
+```
+
+For a single skill, run the installer in your project terminal instead.
+
+```bash
+npx skills@latest add designdifferently/skills --agent claude-code --skill native-ui
+```
+
+This gives you `/native-ui` without the plugin prefix. Both methods use the same `SKILL.md` files and references.
+
 ## Which skill fits?
 
 Each skill works on its own. Use the name in the first column with `--skill`.
@@ -56,6 +79,6 @@ With browser access, the agent can compare the same state before and after. It i
 
 ## Compatibility and updates
 
-Use Claude Code, Codex, Cursor or another agent supported by the installer. If you copy files manually, keep the full folder for each skill, including its references. For an existing managed installation run `npx skills@latest update` or repeat the install command. If you used the former `design-differently` skill, start with `anti-vibecoding`.
+Use Claude Code, Codex, Cursor or another agent supported by the installer. If you copy files manually, keep the full folder for each skill, including its references. For an installation managed by `npx`, run `npx skills@latest update` or repeat the install command. Update the Claude Code plugin through `/plugin`. If you used the former `design-differently` skill, start with `anti-vibecoding`.
 
 [Guide and examples](https://designdifferently.co/freebies/design-differently) · [MIT License](LICENSE)
