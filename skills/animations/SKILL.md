@@ -1,6 +1,6 @@
 ---
 name: animations
-description: Design, diagnose, tune or remove interface motion. Use for microinteractions, gesture physics, state transitions, reduced motion and animation jank.
+description: Design, diagnose, tune or remove interface motion. Use for microinteractions, drag inertia, gesture physics, state transitions, reduced motion and animation jank.
 license: MIT
 metadata:
   author: Design Differently
@@ -11,7 +11,7 @@ metadata:
 Watch the interaction and identify its trigger, target, frequency and meaningful end state. Check existing timing tokens and intentional brand motion. A repeated action should feel immediate. Use motion to explain where something came from, what changed or what can be interrupted. Start with a still version.
 
 - For clicks, overlays and state changes read [timing and feedback](references/feedback.md).
-- For direct manipulation, snap points and linked surfaces read [gestures](references/gestures.md).
+- For drags, rotation, snap points and linked surfaces read [gestures](references/gestures.md). Separate active control, release and cancellation. Verify that returning without pressing cannot steer motion.
 - For diagnosing, removing or implementing a transition use [delivery and profiling](references/delivery.md).
 
 During a review, leave files alone. Give a verdict for each relevant effect (keep, tune, remove or add), a reproducible trigger, the observed impact and one concrete change. During repair, preserve the component contract, hit area, focus and final state. Respect reduced motion from the start. Never require an animation to finish before input can work.

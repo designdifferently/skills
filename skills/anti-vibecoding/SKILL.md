@@ -23,7 +23,8 @@ Apply relevant checks in [the UX review](references/ux-review.md) to the task. P
 - If a common interaction is surprising, ambiguous or hidden, [research the convention](references/patterns.md) before proposing a change. Compare against what this audience knows.
 - In an app, [check shortcuts](references/shortcuts.md) for frequent actions. Implement missing, conflict-free bindings in scope during repair. Leave ordinary web pages alone.
 - Preserve intentional fonts. [Serve webfonts locally](references/fonts.md). Never add runtime calls to external font providers.
-- For presentation or language use [visual and copy rules](references/visual-and-copy.md). For motion, touch or focus use [interaction rules](references/interaction.md).
+- For presentation or language use [visual and copy rules](references/visual-and-copy.md). Use [interaction rules](references/interaction.md) for motion, touch and input.
+- Walk each primary task in scope by keyboard alone. Check focus visibility, activation, escape and recovery. For draggable controls, release outside and return without pressing. Flag any continued pointer control.
 
 ## Repair and verify
 

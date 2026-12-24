@@ -12,6 +12,13 @@ Use these when the visible symptom involves motion, focus, touch, or a component
 - Accept a new action while a transition is in progress. Start from the currently displayed position rather than replaying the previous start. Keep a short opacity or color cue when it helps under reduced motion, and make the result legible without movement.
 - Use a live indicator only for a meaningful live state. Pair it with a label. Prefer a quiet static treatment when continuous motion would distract.
 
+## Keyboard and dragging audit
+
+- Follow each primary task with Tab and Shift+Tab, including its error path and return. Check native Enter and Space activation, arrows within composite controls, and Escape for the top layer. Preserve text editing. Check for traps, double activation and lost focus after deletion or validation.
+- Verify a steady, high-contrast `:focus-visible` indicator with no layout shift. Test keyboard use after a mouse click. Keep browser focus cues for text entry. Check clipping, sticky bars, long lists, dark mode and forced colors.
+- Drag past the component, release outside, return and move with no buttons down. Repeat with window blur or canceled capture. An orbit may coast independently, a resize should hold its last size. Neither should follow hover. Check the cursor resets, a fresh drag works and the action has keyboard and non-drag alternatives.
+- Record the failing sequence and resulting state. With source alone, identify the untested behavior explicitly.
+
 ## Overlays and focus
 
 - Use the project's dialog or popover primitive. Place modal focus predictably, contain it while the modal is active, support dismissal, and restore focus to the trigger or a logical next target. Leave a visible `:focus-visible` style on keyboard controls.

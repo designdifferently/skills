@@ -31,8 +31,8 @@ Each skill works on its own. Use the name in the first column with `--skill`.
 | Skill | When to use it |
 | --- | --- |
 | [anti-vibecoding](skills/anti-vibecoding/SKILL.md) | Your screen looks generic or assumes too much knowledge. Review the first visit, brand choices and usability. |
-| [native-ui](skills/native-ui/SKILL.md) | A phone zooms into an input, a sheet scrolls the page behind it or app shortcuts and focus feel wrong. |
-| [animations](skills/animations/SKILL.md) | A press feels late, a drag snaps back abruptly or a transition breaks when interrupted. |
+| [native-ui](skills/native-ui/SKILL.md) | Fix mobile zoom, scrolling, app shortcuts, [keyboard focus](skills/native-ui/references/keyboard-focus.md) or a [drag that sticks after release](skills/native-ui/references/dragging-state.md). |
+| [animations](skills/animations/SKILL.md) | A press feels late, a rotating object stops abruptly or a transition breaks when interrupted. |
 | [visual-design](skills/visual-design/SKILL.md) | Refine the palette, icon family, imagery, dark surfaces or link preview around the existing brand. |
 | [layout](skills/layout/SKILL.md) | Find the cause of weak hierarchy, cramped rows, overflow or jumps when real content arrives. |
 | [typography](skills/typography/SKILL.md) | Check reading comfort, localized labels and font loading. Choose and serve licensed fonts locally. |
