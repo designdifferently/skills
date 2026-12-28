@@ -1,0 +1,4 @@
+interface:
+  display_name: "Penthtest · UI edge cases"
+  short_description: "Test unusual inputs, uploads and interrupted tasks"
+  default_prompt: "Use $penthtest to exercise edge cases in this interface. Reproduce failures, check recovery and rank the results before editing."

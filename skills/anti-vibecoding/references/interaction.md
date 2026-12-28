@@ -17,6 +17,7 @@ Use these when the visible symptom involves motion, focus, touch, or a component
 - Follow each primary task with Tab and Shift+Tab, including its error path and return. Check native Enter and Space activation, arrows within composite controls, and Escape for the top layer. Preserve text editing. Check for traps, double activation and lost focus after deletion or validation.
 - Verify a steady, high-contrast `:focus-visible` indicator with no layout shift. Test keyboard use after a mouse click. Keep browser focus cues for text entry. Check clipping, sticky bars, long lists, dark mode and forced colors.
 - Drag past the component, release outside, return and move with no buttons down. Repeat with window blur or canceled capture. An orbit may coast independently, a resize should hold its last size. Neither should follow hover. Check the cursor resets, a fresh drag works and the action has keyboard and non-drag alternatives.
+- For a reversible two-stop switch, test a deliberate flick in both directions. Start above 0.6 CSS px/ms along the track with at least 8 CSS px toward the other stop. The state should change once during movement and survive recoil, exit or capture loss. Check touch separately. Keep drawers reversible and exclude destructive actions.
 - Record the failing sequence and resulting state. With source alone, identify the untested behavior explicitly.
 
 ## Overlays and focus

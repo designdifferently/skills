@@ -1,6 +1,6 @@
 # Design Differently Skills
 
-Seven design skills for coding agents, by **Design Differently**. Start with **Anti-vibecoding** for a fresh look at your interface. Pick a focused skill when you already know what feels off.
+Eight design and testing skills for coding agents, by **Design Differently**. Start with **Anti-vibecoding** for a fresh look at your interface. Pick a focused skill when you already know what feels off.
 
 ## Install
 
@@ -26,7 +26,7 @@ Add `--global` for access across projects. Use `--list` with the first command t
 
 ### Claude Code
 
-Choose one installation method. For all seven skills as a plugin, run this inside Claude Code 2.1.275 or later.
+Choose one installation method. For all eight skills as a plugin, run this inside Claude Code 2.1.275 or later.
 
 ```text
 /plugin install dd --marketplace designdifferently/skills
@@ -37,6 +37,7 @@ Run `/reload-plugins` to refresh the current session. Type `/dd:` to see the ava
 ```text
 /dd:anti-vibecoding Review the first screen for a new customer. Rank the issues before editing.
 /dd:native-ui Check keyboard focus and a drag released outside the panel.
+/dd:penthtest Test this screen with unusual inputs and interrupted actions. Report what you reproduced.
 ```
 
 For a single skill, run the installer in your project terminal instead.
@@ -54,12 +55,21 @@ Each skill works on its own. Use the name in the first column with `--skill`.
 | Skill | When to use it |
 | --- | --- |
 | [anti-vibecoding](skills/anti-vibecoding/SKILL.md) | Your screen looks generic or assumes too much knowledge. Review the first visit, brand choices and usability. |
-| [native-ui](skills/native-ui/SKILL.md) | Fix mobile zoom, scrolling, app shortcuts, [keyboard focus](skills/native-ui/references/keyboard-focus.md) or a [drag that sticks after release](skills/native-ui/references/dragging-state.md). |
-| [animations](skills/animations/SKILL.md) | A press feels late, a rotating object stops abruptly or a transition breaks when interrupted. |
+| [native-ui](skills/native-ui/SKILL.md) | Fix mobile zoom, scrolling, app shortcuts, [keyboard focus](skills/native-ui/references/keyboard-focus.md), a [drag that sticks after release](skills/native-ui/references/dragging-state.md) or a [switch that flips back](skills/native-ui/references/dragging-state.md#two-state-switches). |
+| [animations](skills/animations/SKILL.md) | A press feels late, a rotating object stops abruptly or a transition breaks when interrupted. Tune [switch motion](skills/animations/references/gestures.md#switches-on-a-fixed-track) and optional stretch. |
 | [visual-design](skills/visual-design/SKILL.md) | Refine the palette, icon family, imagery, dark surfaces or link preview around the existing brand. |
 | [layout](skills/layout/SKILL.md) | Find the cause of weak hierarchy, cramped rows, overflow or jumps when real content arrives. |
 | [typography](skills/typography/SKILL.md) | Check reading comfort, localized labels and font loading. Choose and serve licensed fonts locally. |
 | [ux-flows](skills/ux-flows/SKILL.md) | Walk through onboarding, forms, empty states, errors, safe retries and confirmation. |
+| [penthtest](skills/penthtest/SKILL.md) | Reproduce UI edge cases with long names, unusual characters, file selections, interrupted gestures and retries. |
+
+## Test an interface
+
+```bash
+npx skills@latest add designdifferently/skills --skill penthtest
+```
+
+**Penthtest** is a functional UI check. It starts with an ordinary task, varies the data or timing and checks whether the person can finish without losing work. It uses [small synthetic samples](skills/penthtest/references/data.md), checks [interruptions and recovery](skills/penthtest/references/behavior.md) and reports steps to reproduce each failure. It does not perform security penetration testing.
 
 ## Try a review
 

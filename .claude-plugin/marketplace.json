@@ -10,7 +10,7 @@
       "name": "dd",
       "displayName": "Design Differently Skills",
       "source": "./",
-      "description": "Seven skills for auditing and refining web and app interfaces. Start with /dd:anti-vibecoding for a first review.",
+      "description": "Eight skills for reviewing interfaces, improving design and testing UI edge cases. Start with /dd:anti-vibecoding for a first review.",
       "category": "design"
     }
   ]

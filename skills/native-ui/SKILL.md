@@ -1,6 +1,6 @@
 ---
 name: native-ui
-description: Make a web app feel at home on touch and desktop. Use for mobile zoom, soft keyboards, scrolling, keyboard navigation, focus rings, shortcuts, menus and stuck dragging or resizing.
+description: Make a web app feel at home on touch and desktop. Use for mobile zoom, soft keyboards, scrolling, keyboard navigation, focus rings, shortcuts, menus, switch gestures and stuck drags or resizes.
 license: MIT
 metadata:
   author: Design Differently
@@ -12,7 +12,7 @@ Walk the target task as a new user and a regular. Identify the host, device and 
 
 - On a phone, [check the viewport, gestures and inputs](references/touch.md). Keep zoom available, actions reachable and text editable. Follow the actual scroll container.
 - [Complete each primary task by keyboard](references/keyboard-focus.md) on sites and apps. Keep focus visible, quiet and predictable through errors, overlays and return visits.
-- For dragging, resizing or rotating, [check pointer ownership and cleanup](references/dragging-state.md). Release outside, return without pressing and verify the component stays independent of the pointer.
+- For dragging, resizing or rotating, [check pointer ownership and cleanup](references/dragging-state.md). For a draggable two-state switch, [test the force threshold](references/dragging-state.md#two-state-switches) during movement. Recoil cannot undo a committed flick.
 - For overlays and repeat use, [check focus, navigation and continuity](references/navigation.md). Support switching between touch, mouse and keyboard mid-task.
 - In an application, [inventory and implement familiar shortcuts](references/shortcuts.md) for frequent in-scope actions when making changes. Follow the conventions of comparable apps on this platform. Preserve custom mappings and flag conflicts. Keep ordinary sites free of global app bindings.
 

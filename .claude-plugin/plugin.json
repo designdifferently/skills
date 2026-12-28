@@ -1,8 +1,8 @@
 {
   "name": "dd",
   "displayName": "Design Differently Skills",
-  "version": "1.0.0",
-  "description": "Review a screen for generic design and confusing interactions, or focus on native controls, animation, visual design, layout, typography and UX flows.",
+  "version": "1.1.0",
+  "description": "Review interface design, refine native controls, motion, visuals, layout, typography and UX flows, and test UI edge cases.",
   "author": {
     "name": "Design Differently",
     "url": "https://designdifferently.co"
@@ -10,5 +10,5 @@
   "homepage": "https://designdifferently.co/freebies",
   "repository": "https://github.com/designdifferently/skills",
   "license": "MIT",
-  "keywords": ["design", "ui", "ux", "accessibility", "typography", "animation"]
+  "keywords": ["design", "ui", "ux", "accessibility", "typography", "animation", "ui-testing"]
 }

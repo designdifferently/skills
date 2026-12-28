@@ -19,7 +19,7 @@ Search visible strings, message catalogs and metadata for generic copy, decorati
 - Capture the relevant route, UI state, and screen size before and after if browser tooling is available. Start with an ordinary desktop size and the product's narrow layout. Keep scratch captures out of product commits unless asked.
 - Confirm layout with realistic copy and values. Test a long button label, empty or pending content, and the fallback image or font if that is what changed. Compare the same state and viewport both times.
 - If an element jumps, check what changed size first. Late media, font swaps, validation messages, and a disappearing scrollbar can move nearby controls. Reserve the needed footprint and verify again with a slower load or response.
-- If a transition is at issue, trigger it twice quickly and reverse it before completion. Check that the last action wins, focus is correct, and reduced motion still communicates the result. Take a short recording if still screenshots hide timing.
+- If a transition is at issue, trigger it twice quickly and reverse it before completion. Check that the last distinct action wins (recoil after a switch commits is part of the same gesture), focus is correct, and reduced motion still communicates the result. Take a short recording if still screenshots hide timing.
 - Run the project's relevant checks and separate what was proved by code, by browser interaction, and by a real device. If a browser is unavailable, state the remaining visual checks in the report.
 
 ## Preserve design decisions
