@@ -1,27 +1,44 @@
-# A quick UX review
+# UX review
 
-Use the questions that affect the requested task. Stop when you can identify the likely failure, a change and a way to test it. Keep this checklist out of the report.
+Walk the main task with these questions. Answer all five for each task in scope. The names in brackets are the known effects behind them, so you can explain why.
 
 ## 1. Can I predict the result?
 
-Try the task from a fresh entry point with realistic data. Record first clicks, backtracking and completion separately from aesthetic preference. Test first impressions with a plain version if polish masks mistakes. Check defaults for bias, disclose consequences and avoid invented social proof. Compare familiar controls with the same task in tools this audience uses. Check whether labels, placement and the resulting state agree. “Save draft” must leave the item private.
+Start from a fresh entry point with realistic data. Say what you expect, then act. Note the first click, each step back and whether you finished. Keep this apart from whether you like the look, because polish can hide a mistake (aesthetic-usability effect). Compare with the same task in tools this audience already uses (Jakob's law). Label, place and result must agree. “Save draft” leaves the item private.
+
+Check preselected options, hidden consequences and invented proof.
 
 ## 2. Can I read the structure at a glance?
 
-Group information into units the reader understands. Put explanations beside their values. Use smaller gaps within groups and larger gaps between them. Reserve frames for real boundaries and connectors for actual relationships, such as a path from finished steps to the current step. Check that grouping cues agree. Equivalent controls should behave alike. Squint or zoom out. Simplify shapes and keep silhouettes distinguishable and give one priority a second cue beyond color. Place vital information where the person is looking during the task.
+- Things that belong together sit closer than things that do not (proximity).
+- An explanation is beside its value.
+- Frames mark real boundaries. Lines connect real sequences.
+- Equal controls look and behave alike (similarity).
+- One thing leads, and color is not its only cue (isolation effect).
+- Important information is where the person already looks, never in something shaped like an ad (banner blindness).
 
-## 3. Can I decide without remembering hidden details?
+## 3. Can I decide without remembering?
 
-Keep prior choices visible between steps. A menu has no magic item limit. For unfamiliar alternatives, group and defer secondary decisions. For a known item, offer scanning or search. Remove repeated work. Keep necessary context and expert paths. Prefer the simpler solution only if both work equally well. Automate predictable effort with a visible, reversible override. Accept harmless formatting differences. For instance, allow spaces in phone numbers, show the normalized result and clarify ambiguous dates or amounts before committing.
+- Earlier choices stay visible in later steps.
+- Unfamiliar options come in groups, with rare ones behind a disclosure (Hick's law).
+- Known items can be found by scanning or search. A menu has no magic limit of seven.
+- Predictable work is done for the person, visibly, and can be undone.
+- Harmless formatting is accepted. A phone number can have spaces.
+- An ambiguous date or amount is cleared up before the commitment.
 
 ## 4. Can I keep working?
 
-Make frequent actions easy to reach and separate destructive neighbors. Check actual target bounds with touch and keyboard. Use usage evidence per role to set priority, retaining infrequent essentials. Teach the first action in context. Offer shortcuts to returning users and avoid interrupting their work with tours or repeated confirmations. Acknowledge input immediately, measure the delay under load and signal longer waits honestly. Use 400 ms as a prompt to investigate response latency in fast tasks. Never delay a response to meet a target or claim success early.
+- Frequent actions are near and big enough. Destructive ones are apart (Fitts's law).
+- The first action is taught where it happens, not in a tour.
+- Regulars can skip the introduction and use shortcuts.
+- Input is acknowledged at once. Look into any reply slower than about 400 ms in a fast task (Doherty threshold). Never delay a reply or claim success early.
 
 ## 5. Can I finish and recover?
 
-Show truthful progress and what remains, especially in the middle. Preserve entered work on failure. Fix the worst moment first. Put a specific recovery action near the failing input. Test completion, cancellation and return. Confirm the outcome, where the result went and what can be done next.
+- Progress is true and shows what remains (goal gradient).
+- An unfinished task is easy to find and resume (Zeigarnik effect).
+- Entered work survives a failure.
+- The way out of an error is next to the error.
+- The end says what happened, where the result is and what comes next. Repair the worst moment first, then the ending (peak-end rule).
 
-## Check attention and memory
-
-In a reorderable list keep the most useful actions easy to find at the beginning or end. Preserve chronological and learned ordering. Use a distinct cue for the exception, keep critical actions out of ad-like banners, and expose an unfinished task with a clear way to resume. Test whether a regular can skip setup and finish sooner. Remove unnecessary waits and time pressure. Compare the most frustrating moment and the ending with the promised outcome.
+Confusion is a guess until someone has watched a real person. Say so in the list.

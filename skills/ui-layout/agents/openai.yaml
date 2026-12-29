@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI layout"
+  short_description: "Keep hierarchy and spacing clear under real data"
+  default_prompt: "Use $ui-layout to test this screen with real content. Propose numbered changes first, then show before and after."

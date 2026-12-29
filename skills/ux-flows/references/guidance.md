@@ -10,6 +10,6 @@ Identify the reader, their vocabulary and the situation. Derive a few voice prin
 
 ## Trust and return visits
 
-- For a personalized result show the data, time range and how it was inferred. Test whether a flattering label could fit anyone. Avoid assuming a person’s age, preferences or experiences. Memories from adolescence and early adulthood can matter in a retrospective. Use the person’s actual history with permission.
-- Let people save, resume, export or undo their work. Show real progress and remaining steps. Do not invent progress or scarcity. Avoid creating loss solely to sell streak repairs. Make recovery terms and prices clear before a commitment.
+- For a personalized result show the data, time range and how it was inferred. Test whether a flattering label could fit anyone. Avoid assuming a person’s age, preferences or experiences. In a yearly summary, for example, use only what the person did, and only with permission.
+- Let people save, resume, export or undo their work. Show real progress and remaining steps. Do not invent progress or scarcity. Do not threaten people with losing something, such as a streak, to sell them a way to keep it. Make recovery terms and prices clear before a commitment.
 - Check the most frustrating moment and the finish. After an important action say what changed, where it went and how to revisit it. Test returning after a partial attempt. Keep the regular path quick without skipping necessary decisions.

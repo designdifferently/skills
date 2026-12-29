@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI animations"
+  short_description: "Tune timing, gestures and feedback in an interface"
+  default_prompt: "Use $ui-animations to check the motion on this screen. Propose numbered changes first, then show before and after."

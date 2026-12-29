@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI typography"
+  short_description: "Set readable type and deliver fonts locally"
+  default_prompt: "Use $ui-typography to check the type on this screen. Propose numbered changes first, then show before and after."

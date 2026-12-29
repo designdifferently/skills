@@ -4,7 +4,7 @@ Use these when the visible symptom involves motion, focus, touch, or a component
 
 ## Motion and state
 
-- Identify why the animation exists, how often it plays, and what it explains. Keep useful feedback and spatial continuity. Inspect the live effect, component context, and project decisions. History and custom timing are clues. Frequent navigation, keyboard selection, and lists generally benefit from immediate feedback.
+- Identify why the animation exists, how often it plays, and what it explains. Keep useful feedback and spatial continuity. Inspect the live effect, component context, and project decisions. History and custom timing are clues. Frequent navigation, keyboard selection and lists respond at once.
 - Remove repetitive scroll reveals and idle effects that compete with the task. Before removing motion, check for initial hidden styles, timers, delayed unmount, stale callbacks, layout changes, and focus restoration. Keep state and input responsive throughout the change.
 - For purposeful motion, use the simplest driver that fits. A small anchored overlay can open quickly from the trigger with opacity and a scale near one. Use the real placement to determine the origin. A centered modal may stay centered. Start with the project's timing tokens and check ease-out against the actual interaction.
 - Give a press immediate visual feedback. Keep the hit area stable and distinguish acknowledgment of the press from success of the operation. Reserve room for loading and success labels so nearby controls stay put.

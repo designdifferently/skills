@@ -1,6 +1,6 @@
 ---
 name: anti-vibecoding
-description: Audit or repair a generic, AI-looking or confusing interface. Use for a broad first impression, a template cleanup or a product that feels wrong for its audience.
+description: Find and remove the typical signs of a vibecoded, AI-looking website or app without redesigning it. Use to polish, clean up, de-slop or review a generic frontend (shadcn or Tailwind defaults, purple gradients, tinted icon boxes, fade-ins, filler copy) and the small UI and UX details AI tools miss.
 license: MIT
 metadata:
   author: Design Differently
@@ -8,29 +8,34 @@ metadata:
 
 # Anti-vibecoding
 
-Use this as the starting review when the design feels off. Limit work to the requested surface. For a review, return numbered findings without edits. A follow-up selection or “all” means repair the chosen findings. In explain mode teach the reasoning with one example. In repair mode implement requested fixes, surfacing competing directions for a choice. Leave business logic, data, routes and backends alone.
+Remove what nobody chose and repair the small details that were missed. The product keeps its own design. Someone new to design should learn why each item matters. Someone experienced should be able to skim the list and pick numbers.
 
-## Start with the person
+## How it runs
 
-Infer the audience, experience, device, task and cost of a mistake from the brief, real content, product rules and existing workflows. State uncertain assumptions. Ask only when the answer changes the decision. A dispatcher may need dense comparisons while a first-time customer needs one clear next step.
+Follow [the workflow](references/workflow.md) every time. It also says how to run this skill alone, a few skills or the whole set.
 
-For a first visit, inspect the screen before reading handler names or hover hints. If only source is available, flag that limitation. Where am I? What can I do? What will happen? How do I recover? Contrast a beginner with a regular. Predict the first action, then try it. Look for evidence against your prediction. Treat confusion as a hypothesis until observed with users.
+1. Capture the current state and go through all of [the checklist](references/checklist.md) that applies.
+2. Propose a numbered list and wait. Never edit before the person picks, also when they asked for a fix.
+3. Change only the picked items. The design stays recognizable.
+4. Always show before and after, in the same state and size.
 
-## Run these checks by default
+## Look with fresh eyes
 
-Apply relevant checks in [the UX review](references/ux-review.md) to the task. Prioritize blocked actions, mistakes and recovery over polish. Report only relevant findings.
+Infer the audience, device, task and cost of a mistake from the brief, real content and existing workflows. State uncertain assumptions. Look at the rendered screen before you read handler names. Where am I? What can I do? What will happen? How do I recover? If only source is available, say so.
 
-- If a common interaction is surprising, ambiguous or hidden, [research the convention](references/patterns.md) before proposing a change. Compare against what this audience knows.
-- In an app, [check shortcuts](references/shortcuts.md) for frequent actions. Implement missing, conflict-free bindings in scope during repair. Leave ordinary web pages alone.
-- Preserve intentional fonts. [Serve webfonts locally](references/fonts.md). Never add runtime calls to external font providers.
-- For presentation or language use [visual and copy rules](references/visual-and-copy.md). Use [interaction rules](references/interaction.md) for motion, touch and input.
-- Walk each primary task in scope by keyboard alone. Check focus visibility, activation, escape and recovery. For draggable controls, release outside and return without pressing. Flag any continued pointer control.
+A sign is a question, not a verdict. The same gradient can be a brand or a default. Look for evidence that someone chose it: a brand guide, a token, a comment, consistent use. Without evidence, list it under Your calls.
 
-## Repair and verify
+## What to check
 
-Preserve approved brand assets, local conventions and component APIs. Use existing tokens, components, accessible primitives and dependencies. Choose the smallest fix that helps the task. Compare the same state and viewport [before and after](references/audit-and-verification.md). Check keyboard, touch and reduced motion where applicable. Run relevant project checks. Update project guidance only when requested.
+- Run `bash scripts/scan.sh <source folder>` from this skill's folder, or read [the search guide](references/scan.md) when there is no shell. Every hit is a candidate. The scan finds only part of the list.
+- Go through [the checklist](references/checklist.md) from start to end.
+- Walk the main task with [the UX review](references/ux-review.md).
+- For presentation or language use [visual and copy rules](references/visual-and-copy.md). For motion, touch, focus and dragging use [interaction rules](references/interaction.md).
+- Preserve intentional fonts and [serve webfonts locally](references/fonts.md). Never add runtime calls to external font providers.
+- If a common interaction is surprising, [research the convention](references/patterns.md) before you propose a change.
+- In an app, [check shortcuts](references/shortcuts.md). A conflict or a broken shortcut is a fix. A new shortcut is always Your call.
 
-For each finding give the location, visible evidence, likely effect on the intended person, one repair and a test. Say what changed, what remains unverified and which owner choices you preserved. Keep explanations in the user's language.
+Use existing tokens, components, accessible primitives and dependencies. Choose the smallest repair that solves the item. [Verify](references/verification.md) the same state before and after.
 
 ## Finish
 

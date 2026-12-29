@@ -1,4 +1,0 @@
-interface:
-  display_name: "Animations"
-  short_description: "Tune timing, gestures and feedback in an interface"
-  default_prompt: "Use $animations to make this sheet respond immediately when I reverse the drag."

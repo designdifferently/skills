@@ -1,8 +1,8 @@
 {
   "name": "dd",
   "displayName": "Design Differently Skills",
-  "version": "1.0.0",
-  "description": "Review a screen for generic design and confusing interactions, or focus on native controls, animation, visual design, layout, typography and UX flows.",
+  "version": "2.0.0",
+  "description": "Seven skills that find AI defaults and missed interface details. They propose first, change only what you pick and show before and after.",
   "author": {
     "name": "Design Differently",
     "url": "https://designdifferently.co"

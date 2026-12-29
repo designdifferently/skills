@@ -2,7 +2,7 @@
 
 Apply to recurring app work, including app surfaces inside websites. Leave articles, marketing pages and ordinary forms with browser and native control behavior. Support keyboard navigation and visible focus everywhere.
 
-Inventory existing commands, custom bindings, platform, browser and editor shortcuts. Choose frequent actions from the task. Select ⌘ on macOS or Ctrl on other platforms as appropriate to the host. These are alternatives, never an instruction to press both. Use the same command for the visible action and its shortcut. During repair, add appropriate missing bindings for existing actions. When a familiar key already does something else, keep the current mapping, explain the tradeoff and suggest a remappable alternative. Respect explicit user preferences.
+Inventory existing commands, custom bindings, platform, browser and editor shortcuts. Choose frequent actions from the task. Select ⌘ on macOS or Ctrl on other platforms as appropriate to the host. These are alternatives, never an instruction to press both. Use the same command for the visible action and its shortcut. A new shortcut is a new feature, so list it under Your calls and add it only when its number is picked. Repairing a broken or conflicting one is a fix. When a familiar key already does something else, keep the current mapping, explain the tradeoff and suggest a remappable alternative. Respect explicit user preferences.
 
 | Intent | Candidate | Boundary |
 | --- | --- | --- |

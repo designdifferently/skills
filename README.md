@@ -1,6 +1,8 @@
 # Design Differently Skills
 
-Seven design skills for coding agents, by **Design Differently**. Start with **Anti-vibecoding** for a fresh look at your interface. Pick a focused skill when you already know what feels off.
+Seven design skills for coding agents, by **Design Differently**. They find the typical signs of a vibecoded interface and more than 300 small UI and UX details that are easy to miss. Your design stays yours.
+
+Every skill works in the same order. It proposes a numbered list, waits for your pick, changes only that and shows before and after.
 
 ## Install
 
@@ -35,7 +37,7 @@ Choose one installation method. For all seven skills as a plugin, run this insid
 Run `/reload-plugins` to refresh the current session. Type `/dd:` to see the available commands. For example, try
 
 ```text
-/dd:anti-vibecoding Review the first screen for a new customer. Rank the issues before editing.
+/dd:anti-vibecoding Check the first screen for a new customer.
 /dd:native-ui Check keyboard focus and a drag released outside the panel.
 ```
 
@@ -47,38 +49,66 @@ npx skills@latest add designdifferently/skills --agent claude-code --skill nativ
 
 This gives you `/native-ui` without the plugin prefix. Both methods use the same `SKILL.md` files and references.
 
-## Which skill fits?
+## Run one skill, a few or the whole set
 
-Each skill works on its own. Use the name in the first column with `--skill`.
+The seven skills stay separate. You decide how many run.
+
+**One skill**, when you know what feels off. It stays in its own area and does not start the others.
+
+```text
+/ui-layout Check the invoice table.
+```
+
+**A few skills**, when you name them.
+
+```text
+Use ux-flows and native-ui on the sign-up form.
+```
+
+**The whole set**, for a full review before a launch or after a long session with AI. Install all seven first.
+
+```text
+Run all Design Differently skills on the dashboard.
+```
+
+You still get one list, one question and one before and after. The skills run in this order: anti-vibecoding, ux-flows, ui-layout, ui-typography, ui-visuals, native-ui, ui-animations. A full review takes longer and uses more tokens, so name the screens you care about.
+
+With the Claude Code plugin the commands start with `/dd:`, for example `/dd:ui-layout`. In Codex use `$ui-layout`.
 
 | Skill | When to use it |
 | --- | --- |
-| [anti-vibecoding](skills/anti-vibecoding/SKILL.md) | Your screen looks generic or assumes too much knowledge. Review the first visit, brand choices and usability. |
-| [native-ui](skills/native-ui/SKILL.md) | Fix mobile zoom, scrolling, app shortcuts, [keyboard focus](skills/native-ui/references/keyboard-focus.md) or a [drag that sticks after release](skills/native-ui/references/dragging-state.md). |
-| [animations](skills/animations/SKILL.md) | A press feels late, a rotating object stops abruptly or a transition breaks when interrupted. |
-| [visual-design](skills/visual-design/SKILL.md) | Refine the palette, icon family, imagery, dark surfaces or link preview around the existing brand. |
-| [layout](skills/layout/SKILL.md) | Find the cause of weak hierarchy, cramped rows, overflow or jumps when real content arrives. |
-| [typography](skills/typography/SKILL.md) | Check reading comfort, localized labels and font loading. Choose and serve licensed fonts locally. |
-| [ux-flows](skills/ux-flows/SKILL.md) | Walk through onboarding, forms, empty states, errors, safe retries and confirmation. |
+| [anti-vibecoding](skills/anti-vibecoding/SKILL.md) | Your screen looks like every other AI-made screen. Finds unchosen defaults, unfinished parts and missed details. |
+| [ux-flows](skills/ux-flows/SKILL.md) | People get stuck. Walks through the first visit, forms, empty states, errors and the way back. |
+| [ui-layout](skills/ui-layout/SKILL.md) | Things jump, overflow or compete. Tests the screen with real content. |
+| [ui-typography](skills/ui-typography/SKILL.md) | Text is hard to read or the font is a default. Checks reading, numbers, languages and font files. |
+| [ui-visuals](skills/ui-visuals/SKILL.md) | Colors, icons and images do not match. Also checks dark mode and the link preview. |
+| [native-ui](skills/native-ui/SKILL.md) | It feels wrong on a phone or by keyboard. Also fixes a [drag that sticks after release](skills/native-ui/references/dragging-state.md). |
+| [ui-animations](skills/ui-animations/SKILL.md) | Motion feels late, breaks when interrupted or gets in the way. |
 
-## Try a review
+## What happens in a run
 
-Tell your agent who the product serves, what they came to do and which decisions to preserve.
+1. **Before.** The agent captures the screens while nothing has changed.
+2. **The list.** You get two kinds of items. *Fixes* are things that fail, such as cut text or a link to nowhere. *Your calls* are matters of taste, such as a gradient or a typeface. Each item says why it matters.
+3. **Your pick.** Reply `all` for every fix, or give numbers. Your calls change only when you pick their number. `Explain 4` tells you more. Nothing is edited before you answer, even if you asked for a fix.
+4. **After.** The agent changes what you picked and shows each screen before and after. Without a browser it shows the old and the new code and says that nobody has seen the screen yet.
 
-> Use anti-vibecoding to review the dashboard for a freelance designer inviting a first client. Keep our brand. Rank the issues by how likely they are to block the invitation. Wait before editing.
+Deliberate choices stay. Tell the agent about them, or keep them in a brand file it can read. At the end it offers to save your decisions in the project, so the next AI edit does not bring the defaults back.
 
-You can pick fixes by number, reply `all` or ask for an explanation. If you already know the problem, go straight to a change.
-
-> Use native-ui and layout to fix the invitation form. Keep Send visible when the keyboard opens. Test a long email address, a failed request and a return to the client list.
-
-## What changes
-
-The agent works with your existing design system and product behavior. A review leaves files alone. A repair can adjust components, styles, interface copy and interaction states within the scope you choose. Ask for project rules if you want to keep a decision for future work.
-
-With browser access, the agent can compare the same state before and after. It identifies anything that still needs a device or user test. The credit at the end of a chat reply stays out of your interface.
+If you already know the reasons, ask for the list only.
 
 ## Compatibility and updates
 
-Use Claude Code, Codex, Cursor or another agent supported by the installer. If you copy files manually, keep the full folder for each skill, including its references. For an installation managed by `npx`, run `npx skills@latest update` or repeat the install command. Update the Claude Code plugin through `/plugin`. If you used the former `design-differently` skill, start with `anti-vibecoding`.
+Use Claude Code, Codex, Cursor or another agent supported by the installer. If you copy files manually, keep the full folder for each skill, including its references. For an installation managed by `npx`, run `npx skills@latest update` or repeat the install command. Update the Claude Code plugin through `/plugin`. If you used the former `design-differently` skill, remove it and start with `anti-vibecoding`.
+
+Version 2 renamed four skills, so they do not clash with other skills in your project. Install the new ones and delete the old folders.
+
+| Before | Now |
+| --- | --- |
+| `animations` | `ui-animations` |
+| `layout` | `ui-layout` |
+| `typography` | `ui-typography` |
+| `visual-design` | `ui-visuals` |
+
+Working on the skills? Run `node tests/check.mjs`. [The test pages](tests/README.md) show what an agent finds and what it should leave alone.
 
 [Guide and examples](https://designdifferently.co/freebies/design-differently) · [MIT License](LICENSE)

@@ -8,15 +8,26 @@ metadata:
 
 # Native UI
 
-Walk the target task as a new user and a regular. Identify the host, device and input methods from the product. Keep existing controls, brand and commands that work. For a review, give numbered findings without edits. For a fix, reproduce the problem and repair the smallest shared cause.
+Walk the target task as a new user and a regular. Identify the host, device and input methods from the product. Keep existing controls, brand and commands that work. Repair the smallest shared cause.
+
+## How it runs
+
+Follow [the workflow](references/workflow.md) every time. It also says how to run this skill alone, a few skills or the whole set.
+
+1. Capture the current state and go through all of [the checklist](references/checklist.md) that applies.
+2. Propose a numbered list and wait. Never edit before the person picks, also when they asked for a fix.
+3. Change only the picked items. The design stays recognizable.
+4. Always show before and after, in the same state and size.
+
+## What to check
 
 - On a phone, [check the viewport, gestures and inputs](references/touch.md). Keep zoom available, actions reachable and text editable. Follow the actual scroll container.
 - [Complete each primary task by keyboard](references/keyboard-focus.md) on sites and apps. Keep focus visible, quiet and predictable through errors, overlays and return visits.
 - For dragging, resizing or rotating, [check pointer ownership and cleanup](references/dragging-state.md). Release outside, return without pressing and verify the component stays independent of the pointer.
 - For overlays and repeat use, [check focus, navigation and continuity](references/navigation.md). Support switching between touch, mouse and keyboard mid-task.
-- In an application, [inventory and implement familiar shortcuts](references/shortcuts.md) for frequent in-scope actions when making changes. Follow the conventions of comparable apps on this platform. Preserve custom mappings and flag conflicts. Keep ordinary sites free of global app bindings.
+- In an application, [inventory the shortcuts](references/shortcuts.md). Repair broken or conflicting ones. Offer a new one under Your calls. Keep ordinary sites free of global app bindings.
 
-Test a complete round trip including interruption and return. Exercise the keyboard alone, visible focus, touch, rotation and a slow response where relevant. Check existing project tests. Describe the effect on the person in their language. Identify what was tested on hardware, simulated or inferred from code. Never present emulation as a device test.
+Test a complete round trip including interruption and return. Identify what was tested on hardware, simulated or inferred from code. Never present emulation as a device test.
 
 ## Finish
 

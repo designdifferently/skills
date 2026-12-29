@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI visuals"
+  short_description: "Choose colors, icons and imagery that fit the brand"
+  default_prompt: "Use $ui-visuals to check color, icons and images here. Propose numbered changes first, then show before and after."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Visual design"
-  short_description: "Choose colors, icons and imagery that fit the brand"
-  default_prompt: "Use $visual-design to refine these dashboard icons and check both color themes."

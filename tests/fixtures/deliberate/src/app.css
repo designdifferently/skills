@@ -1,0 +1,9 @@
+@font-face { font-family: Inter; src: url("/inter.woff2") format("woff2"); font-display: swap; }
+:root { --night: linear-gradient(180deg, #312e81, #4c1d95); }
+body { font-family: Inter, system-ui, sans-serif; margin: 0; color: #1c1a24; }
+.sky { background: var(--night); color: #fff; padding: 72px 24px; }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #4ade80; animation: onair-pulse 2s infinite; }
+@keyframes onair-pulse { 50% { opacity: .4; } }
+@media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+.btn { display: inline-block; padding: 12px 20px; border-radius: 8px; background: #fff; color: #312e81; }
+.btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }

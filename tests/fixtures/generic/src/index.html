@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Vite + React</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top"><b class="logo">⚡ Flowly</b><nav><a href="#">Features</a><a href="#">Pricing</a></nav><div class="btn" onclick="openForm()">Get started</div></header>
+<section class="hero">
+<span class="pill"><i class="dot"></i>Now in beta</span>
+<h1 class="grad">Not just invoicing, it's a smarter way to work</h1>
+<p>Fast · Private · Open source</p>
+<p>Trusted by 10,000+ teams — loved everywhere.</p>
+</section>
+<section class="fade-in">
+<p class="eyebrow">Features</p>
+<h2>Everything You Need</h2>
+<div class="cards">
+<div class="card"><span class="icon">🚀</span><h3>Lightning fast</h3><p>Blazing speed for your workflow.</p></div>
+<div class="card"><span class="icon">🔒</span><h3>Secure</h3><p>Security you can trust.</p></div>
+<div class="card"><span class="icon">✨</span><h3>AI-powered</h3><p>Smart features built in.</p></div>
+</div>
+</section>
+<section class="callout">Invoices are sent at night.</section>
+<section id="form" class="modal" hidden>
+<h2>New invoice</h2>
+<input placeholder="Client email">
+<input placeholder="Amount">
+<button class="x" onclick="closeForm()"><svg width="16" height="16"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor"/></svg></button>
+<button onclick="send()">Submit</button>
+<p class="err"></p>
+</section>
+<section><h2>Invoices</h2><p>No data</p><img src="chart.png"></section>
+<footer>© 2023 Flowly</footer>
+<script src="app.js"></script>
+</body>
+</html>

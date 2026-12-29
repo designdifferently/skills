@@ -1,24 +1,24 @@
 # Visual and copy rules
 
-Use this reference when the rendered interface looks generic, hard to read, or inconsistent with the brand. Bring forward findings that affect the requested UI and have evidence in the project.
+This explains the judgment behind [the checklist](checklist.md). Everything about taste in this file is the owner's call. Propose it and leave it unless they pick it.
 
 ## Does the design belong to this product?
 
-Start with real content from the task. Before a broad redesign, sketch one direction using the existing palette, type roles, alignment and the detail that best explains this product. Swap in another product’s name. If the result still fits equally well, look for more specific content. In a workshop catalog that could be a close-up of the joint. In a dispatch queue it might be an overdue job beside its deadline.
+Start with real content from the task. This skill does not redesign. Swap in another product’s name. If the result still fits equally well, look for more specific content. In a workshop catalog that could be a close-up of the joint. In a dispatch queue it might be an overdue job beside its deadline.
 
 Keep expressive choices when they help. Use numbering for sequences, emphasis for meaning and motion to explain a change. Check the rendered result against the brief. If a repair seems to have no effect, inspect computed styles and conflicting selectors.
 
 ## Typography and identity
 
 - Find the brand wordmark and defined fonts. A text wordmark can set the heading family, or its font can stay local to the mark. An outlined SVG has no live font to inherit. Keep supplied brand assets. If the logo is a stock icon plus a name, identify the branding opportunity for the owner.
-- Treat common scaffold choices such as Inter, Geist, Roboto, Poppins, Playfair Display, or JetBrains Mono as clues. Keep them when they have an intentional role. If replacing a default, choose for the product and reader, test the actual text and scripts, and keep a small type system. One or two families often suffice. Use the system mono stack for code where appropriate.
+- Common scaffold choices such as Inter, Geist, Roboto, Poppins, Playfair Display or JetBrains Mono are a reason to ask who picked them. Keep them when they have an intentional role. If replacing a default, choose for the product and reader, test the actual text and scripts, and keep a small type system. One or two families often suffice. Use the system mono stack for code unless the brand has its own.
 - Set a few type roles and weights through shared styles. Try tighter leading and balanced wrapping for short headings, comfortable line height and measure for longer text, and tabular digits where values change or line up. Check that long labels, diacritics, and large text still fit.
 - Follow [local font delivery](fonts.md) whenever the UI uses webfonts. Test with actual copy and a cold cache.
 - Use the actual logo or wordmark to guide the main color. If the project has no approved mark, start from the existing primary action. Keep other accents subordinate and reserve semantic colors for their states. Preserve existing brand decisions.
 
 ## Copy
 
-Edit only the text that benefits from a change. Keep claims, facts, names, quotations, localization, and intended tone. A dash, quotation mark, or emoji by itself is insufficient evidence.
+Edit only the text that benefits from a change. Keep claims, facts, names, quotations, localization, and intended tone. One dash, quotation mark or emoji is not a finding. The same mark on every screen, or used as decoration, is one item under Your calls.
 
 | Look for | Repair |
 |---|---|

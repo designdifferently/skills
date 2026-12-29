@@ -4,7 +4,7 @@ Check brand guidelines, assets, tokens, production usage and history first. Keep
 
 ## Starter list
 
-Try at most two plausible candidates on the same real content. These are starting points for comparison. Replace this list with the owner's library when available.
+A new typeface is the owner's call. Try at most two plausible candidates on the same real content. These are starting points for comparison. Replace this list with the owner's library when available.
 
 | Need | Candidates | What to compare |
 | --- | --- | --- |
@@ -13,7 +13,7 @@ Try at most two plausible candidates on the same real content. These are startin
 | One family for UI and headings | Mona Sans, Instrument Sans | Distinction between roles and available width axes |
 | Articles, explainers and reports | Source Serif 4, Schibsted Grotesk | Reading rhythm, line length and dense captions |
 | Short expressive headlines | Bricolage Grotesque, Wix Madefor Display | Brand fit, wrapping and clarity at smaller widths |
-| Actual code | System monospace or JetBrains Mono | Distinguishable punctuation and alignment |
+| Actual code | System monospace stack, Commit Mono | Distinguishable punctuation and alignment |
 
 ## Verify delivery
 
