@@ -59,4 +59,10 @@ Go through every row that applies to the screens in scope. **Fix** means somethi
 | M36 | Fix | Number counter announces every step to screen readers | Announce the final value once |
 | M37 | Call | Decorative loop near text | Stop it or remove it |
 
+## Grouped tooltips
+
+| ID | Kind | Look for | Repair |
+| --- | --- | --- | --- |
+| M38 | Fix | A toolbar leaves a trail of tooltips, flashes empty or makes you wait at every icon | Use a [warm handoff](feedback.md#warm-handoff) and verify one visible tooltip per frame |
+
 Do not show IDs in the proposal. Use the running numbers there.

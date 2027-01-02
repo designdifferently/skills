@@ -66,7 +66,7 @@ Go through every row that applies to the screens in scope. **Fix** means somethi
 | A43 | Fix | Text or control below the contrast minimum | 4.5:1 for text, 3:1 for large text and control edges |
 | A44 | Fix | No visible focus when you press Tab | Steady ring on :focus-visible |
 | A45 | Fix | Click handler on a div or span | Real button or link |
-| A46 | Fix | Icon button without a name | Accessible name, and a tooltip on desktop |
+| A46 | Fix | Unnamed icon button or flickering toolbar labels | Accessible name and a desktop tooltip with a [warm handoff](interaction.md#tooltips-and-help) |
 | A47 | Fix | Clickable thing with no hover, pressed or disabled state | Add the missing states from the existing style |
 | A48 | Fix | Disabled button that does not say why | Say what is missing next to it |
 | A49 | Fix | Tap area under 24 px, or cramped on a phone | At least 24 px, near 44 px for common touch controls |

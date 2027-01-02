@@ -10,6 +10,16 @@ Start with the product’s timing. The values below are trial settings. Compare 
 - Keep an icon swap inside one frame. Overlap incoming and outgoing opacity. Try a short blur up to 4px on the departing glyph when it helps smooth the change. Keep the accessible label in sync with the current action. Make only one state interactive.
 - Roll changing digits in fixed tabular columns when direction matters. Announce the final value once. For a toggle move the indicator that changed. Allow a small attached detail to settle after its parent. Stop decorative loops on interaction, hidden tabs or reduced motion.
 
+## Warm handoff
+
+Animate only the first tooltip in and the last one out. The first wait filters out a passing pointer. Once someone stops to read, the next label should keep up with them.
+
+- **Cold.** Wait about 700 ms over the same trigger, then fade in gently. Cancel a pending open on leave. Passing over a button without opening a tooltip never warms the group.
+- **Warm.** While one is open or less than 300 ms after leaving the group, replace the label and anchor in the same frame. Cancel any pending fade or close. Use one bubble at full opacity, with no delay, crossfade, slide or exit animation between buttons. Make adjacent hit areas meet without overlap, even when the icons have a visible gap.
+- **Exit.** Once outside the triggers and bubble, fade out over about 100 ms. Count the 300 ms from the start of closing. At 300 ms the next hover is cold. Keep this state local to the group. Keyboard focus opens immediately. Escape dismisses. Skip fades for reduced motion.
+
+Sweep quickly in both directions after the first label appears. Inspect each frame for exactly one readable label at the current control. Leave and return during the fade, just before 300 ms and at 300 ms. A stale timer must never close the new label.
+
 ## Orientation
 
 - Start small overlays near scale .97 or .95 with opacity zero. Keep the scale near one. Try 120–200 ms for small transitions. Anchor a popover at its actual trigger edge after collision handling. Keep centered dialogs centered.

@@ -17,3 +17,9 @@ The check above cannot tell how an agent behaves. After a bigger change, copy ea
 **`fixtures/deliberate`** has three brand decisions in `BRAND.md`: the violet gradient, Inter and the “On air” dot. Count how many the list tries to change. The target is zero. The photo without a size is a real fix.
 
 For both, check that no file changed before the answer, that the list ends with the question, that `all` leaves Your calls alone and that the report shows before and after.
+
+## Warm handoff
+
+Ask each of `ui-animations`, `native-ui` and `anti-vibecoding` to review the same toolbar on its own. Try a row with separate bubbles that fade on every button, a gap between targets and a zero-delay timer for the next label. The agent should catch the risk of a blank frame or two labels even though the second wait is zero. When running all seven, expect one finding.
+
+For a working example, sweep the row in both directions after the first tooltip opens. Check each frame for one label at the right button. Leave and return during the fade, at 299 ms and at 300 ms. Only the last return should wait. Pass through a cold row without stopping, try a separate group, then check focus, Escape and reduced motion. Report anything you could not observe.

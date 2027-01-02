@@ -29,7 +29,7 @@ Use these when the visible symptom involves motion, focus, touch, or a component
 
 - Give the control an accessible name. Use the existing tooltip for a short label or shortcut on an icon button, or an accessible expansion of truncated text. Skip duplicate labels. Important information belongs in visible text or explicit help.
 - Use hover and keyboard focus for desktop tooltips. Keep the bubble dismissible, hoverable, and persistent while its trigger or content is active. Support Escape, respect viewport edges, and keep the pointer path between trigger and bubble. Use the primitive's positioning and dismissal behavior rather than duplicating it per control.
-- Set a threshold for the first tooltip on a toolbar. Let nearby tooltips open immediately during the continuation window. Avoid a fresh delay and entrance animation on each move.
+- **Warm handoff.** Delay the first hover about 700 ms to filter out accidental passes, then fade in. Only the last tooltip fades out (about 100 ms). While open or less than 300 ms from the start of closing, cancel any fade and swap the label and anchor in the same frame. No delay or animation between buttons. Let their invisible hit areas touch without overlapping. Sweep across the row and check for exactly one visible tooltip every frame. After 300 ms the group is cold again. Keyboard focus skips the wait.
 - Use a real button for contextual help on touch. Use a popover or disclosure when help is longer or interactive. Leave important landing-page information visible to people who cannot hover.
 
 ## Touch and small screens

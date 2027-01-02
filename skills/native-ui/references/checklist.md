@@ -62,7 +62,7 @@ Go through every row that applies to the screens in scope. **Fix** means somethi
 | N39 | Fix | Shortcut fires while typing | Ignore fields, editors and composition |
 | N40 | Fix | Shortcut takes over a browser command by accident | Free the key, keep the action visible |
 | N41 | Fix | Mac symbols on Windows | Keys for the current platform |
-| N42 | Fix | Tooltip stays open, or cannot be reached | Close on Escape and leave, open on focus |
+| N42 | Fix | Tooltip is stuck, unreachable or flickers between buttons | Open on focus, close on Escape and leave, check the [warm handoff](navigation.md#grouped-tooltips) |
 | N43 | Fix | List jumps when new items arrive above | Keep the visible item in place |
 | N44 | Fix | Wrong theme flashes on load | Set the theme before first paint |
 | N45 | Call | Frequent action without a shortcut | One familiar, free key, shown beside the action |

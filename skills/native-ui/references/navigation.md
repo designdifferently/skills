@@ -10,7 +10,13 @@ Open a modal with sensible initial focus, contain focus, make the background ine
 
 Use visible choices and recent items. Keep learned order, with priority items near the ends of flexible lists. Use a native select for a short list. For lengthy filtering use an accessible combobox with a labelled input, expanded state, active option, arrows, Enter, Escape, a no-results state and a clear way back. Keep normal text editing. A daily app may benefit from a searchable command menu with shortcut hints and the same permissions as visible actions.
 
-For pointer menus allow diagonal travel to a submenu using a safe corridor or small exit delay. Keep click and keyboard access. Tooltips supplement a named control. Delay the first one in a group, then open adjacent ones immediately during a short grace period. Support focus, hover into the bubble, viewport edges and Escape. Put essential instructions in view. Use a button and popover for touch help or interactive content.
+For pointer menus allow diagonal travel to a submenu using a safe corridor or small exit delay. Keep click and keyboard access.
+
+## Grouped tooltips
+
+Tooltips supplement a named control. Open immediately on keyboard focus. Keep the bubble reachable from its trigger, respect viewport edges and dismiss on Escape without moving focus. Put essential instructions in view. Use a button and popover for touch help or interactive content.
+
+Use a **warm handoff** within each toolbar. Give adjacent buttons invisible hit areas that meet without overlap. Wait about 700 ms on the first hover, then fade in. Cancel the wait on early leave. Fade out only when leaving the group, over about 100 ms. While open or less than 300 ms after closing starts, cancel pending animations and replace the tooltip and its trigger association in the same frame. Skip both fades during swaps and for reduced motion. At 300 ms the next hover waits again. Sweep the row in both directions and check every frame for exactly one visible label.
 
 ## Stay oriented
 
