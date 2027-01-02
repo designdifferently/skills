@@ -10,6 +10,17 @@ Start with the product’s timing. The values below are trial settings. Compare 
 - Keep an icon swap inside one frame. Overlap incoming and outgoing opacity. Try a short blur up to 4px on the departing glyph when it helps smooth the change. Keep the accessible label in sync with the current action. Make only one state interactive.
 - Roll changing digits in fixed tabular columns when direction matters. Announce the final value once. For a toggle move the indicator that changed. Allow a small attached detail to settle after its parent. Stop decorative loops on interaction, hidden tabs or reduced motion.
 
+## Ready layer
+
+Prepare the hover highlight before the pointer arrives. Give the control a transparent decoration behind its content, such as a `::before` with `opacity: 0` and `pointer-events: none`. Set its final background and shadow up front. On hover and leave, change only its opacity. Never animate color, shadow or filter for hover. Switch details such as underlines instantly. Keep the trigger in place at its full size.
+
+Check two different symptoms.
+
+- **A flash on first entry.** Reload with the pointer away. Compare the first and later passes, including on a scaled canvas. Changing paint properties can require a repaint each frame. Check paint and compositing in a trace on the affected device before naming a cause. A transparent element guarantees neither an early paint nor a GPU layer. Avoid permanent `will-change`.
+- **Flicker that repeats.** Hold still just inside each edge. If the trigger moves, shrinks or gets covered, it can lose hover, reset and capture it again. Check the hit target throughout the transition. A longer fade cannot repair a changing target.
+
+Scope hover to `@media (hover: hover)`. Keep keyboard focus, pressed and selected states independent. With reduced motion, show the highlight instantly.
+
 ## Warm handoff
 
 Animate only the first tooltip in and the last one out. The first wait filters out a passing pointer. Once someone stops to read, the next label should keep up with them.

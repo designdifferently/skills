@@ -2,7 +2,7 @@
 
 Go through every row that applies to the screens in scope. **Fix** means something fails and can be repaired without changing the design. **Call** means it works, but the owner decides. A deliberate, documented choice goes under Kept, whatever the row says.
 
-## Phone
+## Phone and pointer input
 
 | ID | Kind | Look for | Repair |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ Go through every row that applies to the screens in scope. **Fix** means somethi
 | N06 | Fix | Keyboard covers the field, the error or the main button | Shrink or scroll the body and keep the action visible |
 | N07 | Fix | 100vh hides the bottom under browser bars | dvh or svh, chosen by purpose |
 | N08 | Fix | Content under the notch or home indicator | Safe-area insets, added once |
-| N09 | Fix | Hover style stays after a tap | Scope hover to devices that hover |
+| N09 | Fix | Hover sticks after a tap, flashes on entry or flickers at the edge | Gate hover by capability and keep the [hit area steady](touch.md#reach-and-feedback) |
 | N10 | Fix | No feedback on press | Pressed state right away |
 | N11 | Fix | Neighboring tap targets too close | More space, or a bigger hit area |
 | N12 | Fix | Page behind a sheet scrolls | Lock it and give the scroll position back |

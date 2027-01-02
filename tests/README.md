@@ -18,6 +18,12 @@ The check above cannot tell how an agent behaves. After a bigger change, copy ea
 
 For both, check that no file changed before the answer, that the list ends with the question, that `all` leaves Your calls alone and that the report shows before and after.
 
+## Ready layer
+
+Review a button that transitions its background and shadow, a second that shrinks under the pointer, and a third with a transparent, non-interactive highlight that fades behind the label. Try each of `ui-animations`, `native-ui` and `anti-vibecoding` alone. Expect the first two to be flagged and the third kept. A press that scales only an inner glyph should also pass.
+
+Reload with the pointer away, compare first and repeat hovers, then hold still just inside every edge. Repeat on a scaled surface. Check which control receives the click, Tab focus, a touch tap and reduced motion. Separate observed flicker from risks inferred from CSS. Only report a rendering cause if a trace supports it.
+
 ## Warm handoff
 
 Ask each of `ui-animations`, `native-ui` and `anti-vibecoding` to review the same toolbar on its own. Try a row with separate bubbles that fade on every button, a gap between targets and a zero-delay timer for the next label. The agent should catch the risk of a blank frame or two labels even though the second wait is zero. When running all seven, expect one finding.

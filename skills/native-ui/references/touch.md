@@ -1,4 +1,4 @@
-# Mobile checks
+# Touch and pointer checks
 
 ## Inputs
 
@@ -11,6 +11,7 @@
 
 - Enlarge the actual hit box around small icons toward 44 × 44 CSS px. Separate adjacent targets. Keep the primary action reachable with one hand without covering the last row.
 - Scope hover to @media (hover: hover). Pair it with focus-visible and a pressed state. Clear -webkit-tap-highlight-color only where equivalent immediate feedback exists. On rapid repeat controls use touch-action: manipulation to discourage double-tap zoom while preserving pinch and pan.
+- **Ready layer.** Prepare a transparent highlight behind the label with `pointer-events: none`. Fade only its opacity. Keep colors, shadows and filters fixed and switch underlines instantly. Check a first pass after reload for a flash. If flicker repeats with the pointer still at the edge, look for a trigger that moves, shrinks or gets covered. Keep the full hit area in place.
 - Retain selection, copy and normal link behavior on useful content. Limit user-select: none and draggable="false" to accidental drag surfaces such as decorative images or handles.
 - Prefer native horizontal scrolling. Try scroll-snap-type: x mandatory and scroll-snap-align: start for cards that fit. Match scroll padding to the inset and leave a hint of the next card. Use proximity for oversized items. Offer keyboard or button access. For custom horizontal gestures allow vertical panning and pinch zoom, capture the intended axis after clear intent and handle pointercancel. Never trap page scroll.
 

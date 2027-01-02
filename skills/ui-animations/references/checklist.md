@@ -10,7 +10,7 @@ Go through every row that applies to the screens in scope. **Fix** means somethi
 | M02 | Fix | Animation blocks the next click | Accept input at any moment |
 | M03 | Fix | Success shown before the real result | Separate “pressed” from “done” |
 | M04 | Fix | Hit area shrinks with the pressed button | Scale the inside, keep the target |
-| M05 | Fix | Element moves away on hover and flickers | Hover on a stable parent |
+| M05 | Fix | Hover keeps flickering under a still pointer | Keep the hit area fixed and the [highlight](feedback.md#ready-layer) out of hit testing |
 | M06 | Fix | Loading label changes the button width | Reserve the widest state |
 | M07 | Fix | Icon swap changes its label too late | Update both together |
 | M08 | Call | Shake on an error | Clear message first, small shake at most once |
@@ -59,10 +59,11 @@ Go through every row that applies to the screens in scope. **Fix** means somethi
 | M36 | Fix | Number counter announces every step to screen readers | Announce the final value once |
 | M37 | Call | Decorative loop near text | Stop it or remove it |
 
-## Grouped tooltips
+## Hover and grouped tooltips
 
 | ID | Kind | Look for | Repair |
 | --- | --- | --- | --- |
 | M38 | Fix | A toolbar leaves a trail of tooltips, flashes empty or makes you wait at every icon | Use a [warm handoff](feedback.md#warm-handoff) and verify one visible tooltip per frame |
+| M39 | Fix | First hover flashes or animates a background, shadow or filter | Use a [ready layer](feedback.md#ready-layer) and fade only its opacity |
 
 Do not show IDs in the proposal. Use the running numbers there.

@@ -36,7 +36,7 @@ code A05 "colored stripe on the left" 'border-(l|s)-(2|4|8|\[)|border-(left|inli
 code A06 "glass or blur" 'backdrop-blur|backdrop-filter|backdropFilter' "$@"
 code A08 "spaced capitals" 'uppercase[^"]*tracking-|tracking-[^"]*uppercase|letter-spacing:[[:space:]]*0?\.[1-9]' "$@"
 code A13 "glow or blurred blob" 'blur-(2xl|3xl|\[)|shadow-\[0_0_|shadow-(purple|violet|indigo|blue|primary)[-/]|box-shadow:[[:space:]]*0 0 [0-9]{2}' "$@"
-code A14 "grows or lifts on hover" 'hover:(scale-|-translate-y)|whileHover' "$@"
+code A14 "moves or scales on hover" 'hover:(scale-|-?translate-)|whileHover|:hover[[:space:]]*\{[^{}]*(transform[[:space:]]*:[^;{}]*(translate|scale)|(translate|scale)[[:space:]]*:)' "$@"
 code A15 "entrance animation" 'fade-?in|fadeIn|slide-?up|slideUp|whileInView|data-aos|animate-in|initial=\{\{[^}]*opacity:[[:space:]]*0' "$@"
 code A16 "live dot or pulse" 'animate-(ping|pulse)|animation[^;]*(pulse|blink|ping)|(size|w)-(1|1\.5|2|2\.5)[" ][^>]*rounded-full|rounded-full[^>]*[" ](size|w)-(1|1\.5|2|2\.5)["  ]' "$@"
 markup A17 "sparkle, rocket or lightning icon" '<(Sparkles?|Rocket|Zap|Wand2?|WandSparkles)([^a-zA-Z]|$)' "$@"

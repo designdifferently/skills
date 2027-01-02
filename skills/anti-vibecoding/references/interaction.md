@@ -12,6 +12,10 @@ Use these when the visible symptom involves motion, focus, touch, or a component
 - Accept a new action while a transition is in progress. Start from the currently displayed position rather than replaying the previous start. Keep a short opacity or color cue when it helps under reduced motion, and make the result legible without movement.
 - Use a live indicator only for a meaningful live state. Pair it with a label. Prefer a quiet static treatment when continuous motion would distract.
 
+## Ready layer
+
+Keep the trigger still. Give its highlight a transparent layer behind the content from the start, with `pointer-events: none`. Fade only its opacity. Keep color, shadow and filter out of hover transitions. Switch underlines instantly. Check first hover after a reload for a flash and verify rendering costs before attributing it to paint or compositing. If it keeps flickering with the pointer still near an edge, check for a moving, shrinking or covered target.
+
 ## Keyboard and dragging audit
 
 - Follow each primary task with Tab and Shift+Tab, including its error path and return. Check native Enter and Space activation, arrows within composite controls, and Escape for the top layer. Preserve text editing. Check for traps, double activation and lost focus after deletion or validation.

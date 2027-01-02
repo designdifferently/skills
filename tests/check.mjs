@@ -62,7 +62,7 @@ const scan = (folder) => {
   const out = execFileSync("bash", [join(root, "skills/anti-vibecoding/scripts/scan.sh"), join(root, folder)], { encoding: "utf8" });
   return [...out.matchAll(/^\[(\w+)\]/gm)].map((m) => m[1]);
 };
-const planted = ["A01", "A02", "A05", "A06", "A08", "A13", "A15", "A16", "A18", "A18b", "A21", "A23", "A25", "A27", "A30", "A31", "A33", "A35", "A44", "A45", "A49", "A57", "A62", "A63"];
+const planted = ["A01", "A02", "A05", "A06", "A08", "A13", "A14", "A15", "A16", "A18", "A18b", "A21", "A23", "A25", "A27", "A30", "A31", "A33", "A35", "A44", "A45", "A49", "A57", "A62", "A63"];
 const found = scan("tests/fixtures/generic/src");
 for (const id of planted) check(found.includes(id), `scan misses ${id} on the generic page`);
 for (const id of [...found, ...planted]) check(ids.has(id.slice(0, 3)), `scan uses unknown id ${id}`);

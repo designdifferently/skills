@@ -19,7 +19,7 @@ Go through every row that applies to the screens in scope. **Fix** means somethi
 | A11 | Call | Every section centered, same height and same rhythm | Align longer text to the start and let content set the height |
 | A12 | Call | Cards inside cards inside cards | Keep one frame and group the rest with space |
 | A13 | Call | Colored glow, blurred blob or grid pattern behind the content | Remove it, or use a real product detail |
-| A14 | Call | Every card grows or lifts on hover | Remove it from cards that are not clickable |
+| A14 | Call | Every card grows or lifts on hover | Remove false cues on static cards. Keep clickable targets fixed and check flicker under A47 |
 | A15 | Call | Fade-in or slide-up on every section | Show content at once |
 | A16 | Call | Pulsing or static dot that suggests “live” | Keep it only for a real live state with a label |
 | A17 | Call | Sparkle, rocket, lightning or magic wand icon for anything new or AI | Icon that names the action, or none |
@@ -67,7 +67,7 @@ Go through every row that applies to the screens in scope. **Fix** means somethi
 | A44 | Fix | No visible focus when you press Tab | Steady ring on :focus-visible |
 | A45 | Fix | Click handler on a div or span | Real button or link |
 | A46 | Fix | Unnamed icon button or flickering toolbar labels | Accessible name and a desktop tooltip with a [warm handoff](interaction.md#tooltips-and-help) |
-| A47 | Fix | Clickable thing with no hover, pressed or disabled state | Add the missing states from the existing style |
+| A47 | Fix | Missing hover, pressed or disabled state, or hover that flashes or flickers | Restore the existing style and use a [ready layer](interaction.md#ready-layer) for hover |
 | A48 | Fix | Disabled button that does not say why | Say what is missing next to it |
 | A49 | Fix | Tap area under 24 px, or cramped on a phone | At least 24 px, near 44 px for common touch controls |
 | A50 | Fix | Small radius outside, bigger radius inside | Inner radius is the outer radius minus the gap |

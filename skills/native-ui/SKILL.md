@@ -21,7 +21,7 @@ Follow [the workflow](references/workflow.md) every time. It also says how to ru
 
 ## What to check
 
-- On a phone, [check the viewport, gestures and inputs](references/touch.md). Keep zoom available, actions reachable and text editable. Follow the actual scroll container.
+- [Check hover, touch and phone inputs](references/touch.md). Keep targets steady, zoom available and text editable. Follow the actual scroll container.
 - [Complete each primary task by keyboard](references/keyboard-focus.md) on sites and apps. Keep focus visible, quiet and predictable through errors, overlays and return visits.
 - For dragging, resizing or rotating, [check pointer ownership and cleanup](references/dragging-state.md). Release outside, return without pressing and verify the component stays independent of the pointer.
 - For overlays and repeat use, [check focus, navigation and continuity](references/navigation.md). Support switching between touch, mouse and keyboard mid-task.

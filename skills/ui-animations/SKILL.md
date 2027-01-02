@@ -1,6 +1,6 @@
 ---
 name: ui-animations
-description: Design, diagnose, tune or remove interface motion. Use for microinteractions, tooltip groups, drag inertia, gesture physics, state transitions, reduced motion and animation jank.
+description: Design, diagnose, tune or remove interface motion. Use for microinteractions, hover flicker, tooltip groups, drag inertia, gesture physics, state transitions, reduced motion and animation jank.
 license: MIT
 metadata:
   author: Design Differently
@@ -21,7 +21,7 @@ Follow [the workflow](references/workflow.md) every time. It also says how to ru
 
 ## What to check
 
-- For clicks, overlays, grouped tooltips and state changes read [timing and feedback](references/feedback.md).
+- For hover, clicks, overlays, grouped tooltips and state changes read [timing and feedback](references/feedback.md).
 - For drags, rotation, snap points and linked surfaces read [gestures](references/gestures.md). Separate active control, release and cancellation. Verify that returning without pressing cannot steer motion.
 - For diagnosing, removing or building a transition use [delivery and profiling](references/delivery.md).
 
